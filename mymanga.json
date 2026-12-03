@@ -1,16 +1,17 @@
 {
-  "title": "KaguraBachi",
-  "description": "Action Mangan",
-  "artist": "Artist-er nam",
-  "author": "Author-er nam",
-  "cover": "https://i.imgur.com/cover.jpg",
+  "title": "Kagurabachi",
+  "description": "Action manga",
+  "artist": "Takeru Hokazono",
+  "author": "Takeru Hokazono",
+  "cover": "https://imgur.com/OlMQEw3",
   "chapters": {
     "1": {
       "title": "Chapter 1",
       "volume": "1",
       "groups": {
         "MyGroup": "/proxy/api/imgur/chapter/sErxUHf/"
-      }
+      },
+      "last_updated": "1764720000"
     }
   }
 }
